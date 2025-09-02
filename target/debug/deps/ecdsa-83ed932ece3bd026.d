@@ -1,0 +1,12 @@
+/home/sherlock/Desktop/projects_rust/rust_chat_app/target/debug/deps/ecdsa-83ed932ece3bd026.d: /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/lib.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/der.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/hazmat.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/rfc6979.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/sign.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/verify.rs
+
+/home/sherlock/Desktop/projects_rust/rust_chat_app/target/debug/deps/libecdsa-83ed932ece3bd026.rlib: /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/lib.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/der.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/hazmat.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/rfc6979.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/sign.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/verify.rs
+
+/home/sherlock/Desktop/projects_rust/rust_chat_app/target/debug/deps/libecdsa-83ed932ece3bd026.rmeta: /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/lib.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/der.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/hazmat.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/rfc6979.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/sign.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/verify.rs
+
+/home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/lib.rs:
+/home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/der.rs:
+/home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/hazmat.rs:
+/home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/rfc6979.rs:
+/home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/sign.rs:
+/home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.12.4/src/verify.rs:

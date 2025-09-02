@@ -1,0 +1,5 @@
+/home/sherlock/Desktop/projects_rust/rust_chat_app/target/debug/build/num-traits-3f2e0ce5042f6224/build_script_build-3f2e0ce5042f6224.d: /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/num-traits-0.2.19/build.rs
+
+/home/sherlock/Desktop/projects_rust/rust_chat_app/target/debug/build/num-traits-3f2e0ce5042f6224/build_script_build-3f2e0ce5042f6224: /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/num-traits-0.2.19/build.rs
+
+/home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/num-traits-0.2.19/build.rs:

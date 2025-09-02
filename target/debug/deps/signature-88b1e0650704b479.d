@@ -1,0 +1,11 @@
+/home/sherlock/Desktop/projects_rust/rust_chat_app/target/debug/deps/signature-88b1e0650704b479.d: /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/lib.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/error.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/signature.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/signer.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/verifier.rs
+
+/home/sherlock/Desktop/projects_rust/rust_chat_app/target/debug/deps/libsignature-88b1e0650704b479.rlib: /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/lib.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/error.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/signature.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/signer.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/verifier.rs
+
+/home/sherlock/Desktop/projects_rust/rust_chat_app/target/debug/deps/libsignature-88b1e0650704b479.rmeta: /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/lib.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/error.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/signature.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/signer.rs /home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/verifier.rs
+
+/home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/lib.rs:
+/home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/error.rs:
+/home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/signature.rs:
+/home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/signer.rs:
+/home/sherlock/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-1.3.2/src/verifier.rs:
